@@ -1,7 +1,7 @@
 ! Title: FOR CN
 ! Description: Personal strict DNS supplement for ads, telemetry and device-identification candidates in Chinese apps.
-! Version: 2026.10.19.1
-! Last modified: 2026-10-19
+! Version: 2026.12.12.1
+! Last modified: 2026-12-12
 ! Expires: 1 day
 ! Homepage: https://github.com/Harrison-ldy/dowon-dns-for-ad
 ! User-approved strict trial rules. Compatibility and visible-ad effects need device testing.
@@ -102,3 +102,8 @@
 ! JobKorea: advertising candidate; HaGeZi PRO.
 ! Device effects unverified; check job listings, links and applications.
 ||ads.jobkorea.co.kr^
+
+! === Additional trial: 2026-12-12 ===
+! Xiaohongshu: advertising asset candidate listed by HaGeZi LIGHT and PRO.
+! Device effects unverified; check normal image and video loading.
+||ads-hera-s1.xhscdn.com^
